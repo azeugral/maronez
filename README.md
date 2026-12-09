@@ -52,3 +52,10 @@ links e preços da loja, endereço e horário, agenda de guest spots, sinal, dom
   2. `python tools/disponiveis_limpa.py <pasta>/recortes <pasta>/final` faz o acabamento: cores separadas, borda alisada (supersample 2x), sem pontinhos.
   3. Exportar os WebP de `assets/img/disponiveis/` e rodar `python tools/gera_disponiveis.py` (monta o HTML).
 - Provador 3D: LRGZ Manequim (`clientes/maronez.json`, bloco `provador`); os tribais dos mockups têm `trava` (local fixo no corpo).
+
+## Painel de edição (/admin)
+- maronez.com.br/admin: editor do LRGZ Hub (login com código de 6 dígitos no e-mail; config no KV `ed:site:maronez`, repo no token "LRGZ Editor").
+- O que aparece no painel é o que está marcado no HTML: `data-ed-secao` (bloco), `data-ed` (texto ou foto), `data-ed-lista` (itens que dá para incluir, tirar e reordenar), `data-ed-escolha` (categoria do portfólio), `data-ed-livre` (desenho sem recorte).
+- Portfólio: nome e região de cada peça ficam em `span.sr-only` dentro do cartão; o main.js monta a janela ampliada com eles e com a categoria (`data-cat`).
+- Disponíveis: nome no `span.sr-only`, imagem grande no `data-full` da `<img>`, número = posição na grade.
+- Ao editar à mão, manter as marcações. ATENÇÃO: `tools/gera_disponiveis.py` reescreve o disponiveis.html sem as marcações e desfaz o que foi editado no painel; rodar só ajustando o modelo antes.

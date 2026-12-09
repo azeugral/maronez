@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261105b">
+  <link rel="stylesheet" href="css/style.css?v=20261209a">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -91,11 +91,11 @@
 
     <!-- HERO -->
     <section class="hero">
-      <div class="wrap hero__grid">
+      <div class="wrap hero__grid" data-ed-secao="Abertura">
         <div>
           <h1 class="display hero__title">
-            <span class="line"><span>Seja</span></span>
-            <span class="line"><span>Nask!</span></span>
+            <span class="line"><span data-ed="Título (linha 1)">Seja</span></span>
+            <span class="line"><span data-ed="Título (linha 2)">Nask!</span></span>
           </h1>
           <div class="hero__cta">
             <a class="btn" href="/orcamento">Pedir orçamento
@@ -122,44 +122,39 @@
 
     <!-- MARQUEE -->
     <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span class="marquee__item">Freehand</span>
-        <span class="marquee__item">Porto Alegre</span>
-        <span class="marquee__item">Seja Nask!</span>
-        <span class="marquee__item">Sem stencil</span>
-        <span class="marquee__item">Guest spots</span>
-        <span class="marquee__item">Freehand</span>
-        <span class="marquee__item">Porto Alegre</span>
-        <span class="marquee__item">Seja Nask!</span>
-        <span class="marquee__item">Sem stencil</span>
-        <span class="marquee__item">Guest spots</span>
+      <div class="marquee__track" data-ed-secao="Faixa que corre" data-ed-lista="Palavras">
+        <span class="marquee__item" data-ed="Palavra">Freehand</span>
+        <span class="marquee__item" data-ed="Palavra">Porto Alegre</span>
+        <span class="marquee__item" data-ed="Palavra">Seja Nask!</span>
+        <span class="marquee__item" data-ed="Palavra">Sem stencil</span>
+        <span class="marquee__item" data-ed="Palavra">Guest spots</span>
       </div>
     </div>
 
     <!-- TRABALHOS -->
     <section class="section">
-      <div class="wrap">
+      <div class="wrap" data-ed-secao="Portfólio (página inicial)">
         <div class="section-head reveal">
-          <h2 class="display display--l">Portfólio</h2>
+          <h2 class="display display--l" data-ed="Título">Portfólio</h2>
         </div>
-        <div class="works works--home">
+        <div class="works works--home" data-ed-lista="Fotos">
           <a class="work reveal" href="/portfolio">
-            <figure class="ph"><img src="assets/img/portfolio/ombro-fechado.jpg" srcset="assets/img/portfolio/ombro-fechado-640.jpg 640w, assets/img/portfolio/ombro-fechado.jpg 1200w" sizes="(max-width: 900px) 50vw, 33vw" alt="Ombro fechado, ombro, freehand" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="ph"><img data-ed="Foto" src="assets/img/portfolio/ombro-fechado.jpg" srcset="assets/img/portfolio/ombro-fechado-640.jpg 640w, assets/img/portfolio/ombro-fechado.jpg 1200w" sizes="(max-width: 900px) 50vw, 33vw" alt="Ombro fechado, ombro, freehand" width="1200" height="1600" loading="lazy"></figure>
           </a>
           <a class="work reveal" data-delay="1" href="/portfolio">
-            <figure class="ph"><img src="assets/img/portfolio/rosto-pescoco.jpg" srcset="assets/img/portfolio/rosto-pescoco-640.jpg 640w, assets/img/portfolio/rosto-pescoco.jpg 1400w" sizes="(max-width: 900px) 50vw, 33vw" alt="Rosto e pescoço, rosto, freehand" width="1400" height="1867" loading="lazy"></figure>
+            <figure class="ph"><img data-ed="Foto" src="assets/img/portfolio/rosto-pescoco.jpg" srcset="assets/img/portfolio/rosto-pescoco-640.jpg 640w, assets/img/portfolio/rosto-pescoco.jpg 1400w" sizes="(max-width: 900px) 50vw, 33vw" alt="Rosto e pescoço, rosto, freehand" width="1400" height="1867" loading="lazy"></figure>
           </a>
           <a class="work reveal" href="/portfolio">
-            <figure class="ph"><img src="assets/img/portfolio/maos.jpg" srcset="assets/img/portfolio/maos-640.jpg 640w, assets/img/portfolio/maos.jpg 1200w" sizes="(max-width: 900px) 50vw, 33vw" alt="Mãos, mãos, freehand" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="ph"><img data-ed="Foto" src="assets/img/portfolio/maos.jpg" srcset="assets/img/portfolio/maos-640.jpg 640w, assets/img/portfolio/maos.jpg 1200w" sizes="(max-width: 900px) 50vw, 33vw" alt="Mãos, mãos, freehand" width="1200" height="1600" loading="lazy"></figure>
           </a>
           <a class="work reveal" data-delay="1" href="/portfolio">
-            <figure class="ph"><img src="assets/img/portfolio/skate-perna.jpg" srcset="assets/img/portfolio/skate-perna.jpg" sizes="(max-width: 900px) 50vw, 33vw" alt="Personagem de skate com tribal vermelho na perna, ignorant" width="640" height="800" loading="lazy"></figure>
+            <figure class="ph"><img data-ed="Foto" src="assets/img/portfolio/skate-perna.jpg" srcset="assets/img/portfolio/skate-perna.jpg" sizes="(max-width: 900px) 50vw, 33vw" alt="Personagem de skate com tribal vermelho na perna, ignorant" width="640" height="800" loading="lazy"></figure>
           </a>
           <a class="work reveal" href="/portfolio">
-            <figure class="ph"><img src="assets/img/portfolio/10k.jpg" srcset="assets/img/portfolio/10k-640.jpg 640w, assets/img/portfolio/10k.jpg 1200w" sizes="(max-width: 900px) 50vw, 33vw" alt="10K, panturrilha, ignorant" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="ph"><img data-ed="Foto" src="assets/img/portfolio/10k.jpg" srcset="assets/img/portfolio/10k-640.jpg 640w, assets/img/portfolio/10k.jpg 1200w" sizes="(max-width: 900px) 50vw, 33vw" alt="10K, panturrilha, ignorant" width="1200" height="1600" loading="lazy"></figure>
           </a>
           <a class="work reveal" data-delay="1" href="/portfolio">
-            <figure class="ph"><img src="assets/img/portfolio/perna-tribal.jpg" srcset="assets/img/portfolio/perna-tribal-640.jpg 640w, assets/img/portfolio/perna-tribal.jpg 1000w" sizes="(max-width: 900px) 50vw, 33vw" alt="Perna, perna, ignorant" width="1000" height="1250" loading="lazy"></figure>
+            <figure class="ph"><img data-ed="Foto" src="assets/img/portfolio/perna-tribal.jpg" srcset="assets/img/portfolio/perna-tribal-640.jpg 640w, assets/img/portfolio/perna-tribal.jpg 1000w" sizes="(max-width: 900px) 50vw, 33vw" alt="Perna, perna, ignorant" width="1000" height="1250" loading="lazy"></figure>
           </a>
         </div>
         <p class="reveal" style="margin-top:32px">
@@ -175,26 +170,26 @@
     <!-- GUEST SPOTS -->
     <section class="section section--tight">
       <div class="wrap">
-        <div class="guest reveal">
+        <div class="guest reveal" data-ed-secao="Guest spots">
           <div class="guest__head">
-            <h3 class="display display--m">Guest spots</h3>
-            <p class="muted">De tempos em tempos ele sai de Porto Alegre pra tatuar em outra cidade. Por onde já passou e como trazer pra tua.</p>
+            <h3 class="display display--m" data-ed="Título">Guest spots</h3>
+            <p class="muted" data-ed="Texto">De tempos em tempos ele sai de Porto Alegre pra tatuar em outra cidade. Por onde já passou e como trazer pra tua.</p>
           </div>
           <div class="guest__grid">
             <table class="agenda">
               <thead><tr><th>Cidade</th><th>Quando</th><th class="sr-only">Status</th></tr></thead>
-              <tbody>
-                <tr class="agenda__next"><td>Próximo guest</td><td>SP, BH, RJ, SC e outras capitais</td><td><a class="tag tag--open" href="https://docs.google.com/forms/d/e/1FAIpQLSfwezW4VL97CTlI0jnh3Lnm0B7QVS1EsdtJOcn3Nfq_TPLYdg/viewform" target="_blank" rel="noopener">Lista de espera</a></td></tr>
-                <tr><td>Curitiba</td><td>13 a 17 de setembro de 2026</td><td><span class="tag">Encerrado</span></td></tr>
-                <tr><td>São Paulo</td><td>1 a 9 de abril de 2026</td><td><span class="tag">Encerrado</span></td></tr>
-                <tr><td>Belo Horizonte</td><td>1 a 7 de fevereiro de 2026</td><td><span class="tag">Encerrado</span></td></tr>
-                <tr><td>Curitiba</td><td>10 a 14 de setembro de 2025</td><td><span class="tag">Encerrado</span></td></tr>
-                <tr><td>São Paulo</td><td>11 a 17 de agosto de 2025</td><td><span class="tag">Encerrado</span></td></tr>
+              <tbody data-ed-lista="Cidades (agenda)">
+                <tr class="agenda__next"><td data-ed="Cidade">Próximo guest</td><td data-ed="Quando">SP, BH, RJ, SC e outras capitais</td><td><a class="tag tag--open" data-ed="Situação" href="https://docs.google.com/forms/d/e/1FAIpQLSfwezW4VL97CTlI0jnh3Lnm0B7QVS1EsdtJOcn3Nfq_TPLYdg/viewform" target="_blank" rel="noopener">Lista de espera</a></td></tr>
+                <tr><td data-ed="Cidade">Curitiba</td><td data-ed="Quando">13 a 17 de setembro de 2026</td><td><span class="tag" data-ed="Situação">Encerrado</span></td></tr>
+                <tr><td data-ed="Cidade">São Paulo</td><td data-ed="Quando">1 a 9 de abril de 2026</td><td><span class="tag" data-ed="Situação">Encerrado</span></td></tr>
+                <tr><td data-ed="Cidade">Belo Horizonte</td><td data-ed="Quando">1 a 7 de fevereiro de 2026</td><td><span class="tag" data-ed="Situação">Encerrado</span></td></tr>
+                <tr><td data-ed="Cidade">Curitiba</td><td data-ed="Quando">10 a 14 de setembro de 2025</td><td><span class="tag" data-ed="Situação">Encerrado</span></td></tr>
+                <tr><td data-ed="Cidade">São Paulo</td><td data-ed="Quando">11 a 17 de agosto de 2025</td><td><span class="tag" data-ed="Situação">Encerrado</span></td></tr>
               </tbody>
             </table>
             <div class="city city--cta">
-              <span class="city__name">Tua cidade?</span>
-              <span class="city__when">Entra na lista com tua cidade. Com gente suficiente, ele marca o próximo guest.</span>
+              <span class="city__name" data-ed="Chamada (título)">Tua cidade?</span>
+              <span class="city__when" data-ed="Chamada (texto)">Entra na lista com tua cidade. Com gente suficiente, ele marca o próximo guest.</span>
               <a class="btn btn--ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfwezW4VL97CTlI0jnh3Lnm0B7QVS1EsdtJOcn3Nfq_TPLYdg/viewform" target="_blank" rel="noopener">Entrar na lista <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
             </div>
           </div>
@@ -204,13 +199,13 @@
 
     <!-- ARTISTA -->
     <section class="section">
-      <div class="wrap split">
-        <figure class="ph reveal" style="aspect-ratio:4/5;max-width:520px"><img src="assets/img/portfolio/maronez-retrato.jpg" srcset="assets/img/portfolio/maronez-retrato-800.jpg 800w, assets/img/portfolio/maronez-retrato.jpg 1400w" sizes="(max-width: 900px) 100vw, 40vw" alt="Maronez de boné vermelho sentado no sofá do estúdio" width="1080" height="1440" loading="lazy"></figure>
+      <div class="wrap split" data-ed-secao="Quem é Maronez">
+        <figure class="ph reveal" style="aspect-ratio:4/5;max-width:520px"><img data-ed="Foto" src="assets/img/portfolio/maronez-retrato.jpg" srcset="assets/img/portfolio/maronez-retrato-800.jpg 800w, assets/img/portfolio/maronez-retrato.jpg 1400w" sizes="(max-width: 900px) 100vw, 40vw" alt="Maronez de boné vermelho sentado no sofá do estúdio" width="1080" height="1440" loading="lazy"></figure>
         <div class="reveal" data-delay="1">
-          <h2 class="display display--l">Quem é<br>Maronez</h2>
-          <p class="lead" style="margin-top:24px">Eduardo desenhava desde criança e começou a tatuar em 2022, atendendo no bairro onde morava.</p>
-          <p class="muted" style="margin-top:20px">Antes de se consolidar na tatuagem passou por outros ambientes: educador infantil, escritório da Band e secretaria estadual de saúde do RS.</p>
-          <p class="muted" style="margin-top:16px">Se desenvolveu no freehand e hoje <strong style="color:var(--skin)">90% dos trabalhos dele são feitos direto na pele</strong>, à mão livre.</p>
+          <h2 class="display display--l" data-ed="Título">Quem é<br>Maronez</h2>
+          <p class="lead" style="margin-top:24px" data-ed="Texto 1">Eduardo desenhava desde criança e começou a tatuar em 2022, atendendo no bairro onde morava.</p>
+          <p class="muted" style="margin-top:20px" data-ed="Texto 2">Antes de se consolidar na tatuagem passou por outros ambientes: educador infantil, escritório da Band e secretaria estadual de saúde do RS.</p>
+          <p class="muted destaque" style="margin-top:16px" data-ed="Texto 3">Se desenvolveu no freehand e hoje <strong>90% dos trabalhos dele são feitos direto na pele</strong>, à mão livre.</p>
           <p style="margin-top:28px;display:flex;flex-wrap:wrap;gap:28px">
             <a class="link-arrow" href="/freehand">Entender o freehand <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="link-arrow" href="/portfolio">Ver portfólio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -223,26 +218,26 @@
 
     <!-- LOCALIZAÇÃO -->
     <section class="section local">
-      <div class="wrap local__grid">
+      <div class="wrap local__grid" data-ed-secao="Localização">
         <figure class="ph local__photo reveal">
-          <img src="assets/img/portfolio/estudio.jpg" srcset="assets/img/portfolio/estudio-800.jpg 800w, assets/img/portfolio/estudio.jpg 1400w" sizes="(max-width: 900px) 100vw, 45vw" alt="Maronez no estúdio, entre plantas e a janela para a cidade" width="1080" height="1440" loading="lazy">
+          <img data-ed="Foto" src="assets/img/portfolio/estudio.jpg" srcset="assets/img/portfolio/estudio-800.jpg 800w, assets/img/portfolio/estudio.jpg 1400w" sizes="(max-width: 900px) 100vw, 45vw" alt="Maronez no estúdio, entre plantas e a janela para a cidade" width="1080" height="1440" loading="lazy">
         </figure>
         <div class="local__body reveal" data-delay="1">
-          <h2 class="display display--l">Porto Alegre</h2>
-          <p class="lead" style="margin-top:20px">Base em Porto Alegre, sempre com hora marcada. Ele troca de estúdio com frequência, então o endereço do momento vai junto com a confirmação no WhatsApp.</p>
+          <h2 class="display display--l" data-ed="Título">Porto Alegre</h2>
+          <p class="lead" style="margin-top:20px" data-ed="Texto">Base em Porto Alegre, sempre com hora marcada. Ele troca de estúdio com frequência, então o endereço do momento vai junto com a confirmação no WhatsApp.</p>
           <dl class="local__info">
-            <div><dt>Atendimento</dt><dd>Só com agendamento<br>Sem encaixe de porta</dd></div>
-            <div><dt>Endereço</dt><dd>Enviado no WhatsApp<br>ao confirmar a data</dd></div>
+            <div><dt data-ed="Item 1 (título)">Atendimento</dt><dd data-ed="Item 1 (texto)">Só com agendamento<br>Sem encaixe de porta</dd></div>
+            <div><dt data-ed="Item 2 (título)">Endereço</dt><dd data-ed="Item 2 (texto)">Enviado no WhatsApp<br>ao confirmar a data</dd></div>
             <div>
-              <dt>Estúdio</dt>
+              <dt data-ed="Item 3 (título)">Estúdio</dt>
               <dd>
                 <a class="estudio" href="https://www.instagram.com/odio.coletivo/" target="_blank" rel="noopener">
                   <img src="assets/img/odio-coletivo.png" alt="Logo do estúdio Ódio Coletivo" width="46" height="46" loading="lazy">
-                  <span>Integrante do estúdio<strong>Ódio Coletivo</strong></span>
+                  <span data-ed="Item 3 (estúdio)">Integrante do estúdio<strong>Ódio Coletivo</strong></span>
                 </a>
               </dd>
             </div>
-            <div><dt>Fora de POA</dt><dd>Guest spots pelo Brasil<br>Lista de espera aberta</dd></div>
+            <div><dt data-ed="Item 4 (título)">Fora de POA</dt><dd data-ed="Item 4 (texto)">Guest spots pelo Brasil<br>Lista de espera aberta</dd></div>
           </dl>
           <p style="margin-top:8px">
             <a class="btn btn--ghost" href="/orcamento">Pedir orçamento</a>
@@ -254,13 +249,13 @@
 
     <!-- CTA -->
     <section class="section cta-band">
-      <div class="wrap cta-band__in">
-        <h2 class="display display--xl reveal">Bora<br>tatuar?</h2>
+      <div class="wrap cta-band__in" data-ed-secao="Chamada final">
+        <h2 class="display display--xl reveal" data-ed="Título">Bora<br>tatuar?</h2>
         <div class="cta-band__actions reveal" data-delay="1">
           <a class="btn btn--wide" href="/orcamento">Pedir orçamento
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <span class="small muted">Resposta pelo WhatsApp, normalmente no mesmo dia.</span>
+          <span class="small muted" data-ed="Texto">Resposta pelo WhatsApp, normalmente no mesmo dia.</span>
         </div>
       </div>
     </section>
@@ -309,6 +304,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261124h" defer></script>
+  <script src="js/main.js?v=20261209a" defer></script>
 </body>
 </html>

@@ -22,6 +22,11 @@
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* ---------- Faixa que corre: o HTML tem as palavras uma vez (editáveis no painel); aqui duplica para o loop ---------- */
+  document.querySelectorAll(".marquee__track").forEach((tr) => {
+    [...tr.children].forEach((c) => tr.append(c.cloneNode(true)));
+  });
+
   /* ---------- Links de WhatsApp: todos os [data-wa] apontam pro mesmo lugar ---------- */
   const waHref = (text) => {
     if (CONFIG.whatsappNumber) {
@@ -148,12 +153,17 @@
         const src = w.querySelector("img");
         img.src = src.dataset.full || src.src;
         img.alt = src.alt;
-        title.textContent = w.dataset.title || "";
-        style.textContent = w.dataset.style || "";
-        style.previousElementSibling.hidden = style.hidden = !w.dataset.style;
-        region.textContent = w.dataset.region || "";
-        state.textContent = w.dataset.state || "";
-        quote.href = `/orcamento?ref=${encodeURIComponent(w.dataset.title || "")}`;
+        // nome e região vêm dos campos do painel (span.sr-only); estilo e estado saem da categoria
+        const campo = (n) => (w.querySelector(`[data-ed="${n}"]`) || {}).textContent || "";
+        const cats = (w.dataset.cat || "").split(" ");
+        const nome = campo("Nome").trim() || w.dataset.title || "";
+        const estilo = w.dataset.style || [cats.includes("ignorant") && "Ignorant", cats.includes("freehand") && "Freehand"].filter(Boolean).join(" + ");
+        title.textContent = nome;
+        style.textContent = estilo;
+        style.previousElementSibling.hidden = style.hidden = !estilo;
+        region.textContent = campo("Região").trim() || w.dataset.region || "";
+        state.textContent = w.dataset.state || (cats.includes("curada") ? "Curada" : "Fresca");
+        quote.href = `/orcamento?ref=${encodeURIComponent(nome)}`;
         lb.showModal();
       });
     });
@@ -221,7 +231,8 @@
     };
     document.querySelectorAll("[data-order]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        item = { name: btn.dataset.name, price: Number(btn.dataset.price) || 0, qty: 1 };
+        const nomeCard = btn.closest(".product")?.querySelector(".product__name")?.textContent.trim();
+        item = { name: nomeCard || btn.dataset.name, price: Number(btn.dataset.price) || 0, qty: 1 };
         co.querySelector("[data-co-name]").textContent = item.name;
         const img = co.querySelector("[data-co-img]"); img.src = btn.dataset.img; img.alt = item.name;
         const [artLabel, artHint] = (btn.dataset.art || "Arte|O que tu quer na arte?").split("|");

@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261105b">
+  <link rel="stylesheet" href="css/style.css?v=20261209a">
 </head>
 <body>
 
@@ -67,8 +67,8 @@
   <main id="conteudo">
     <section class="block-red page-head" style="padding-bottom:clamp(56px,8vw,110px)">
       <div class="wrap block-red__in">
-        <div>
-          <h1 class="display display--xl">Sala de espera</h1>
+        <div data-ed-secao="Topo da página">
+          <h1 class="display display--xl" data-ed="Título">Sala de espera</h1>
         </div>
         <div class="tv" data-embed="youtube" data-title="Kick Buttowski na TV do estúdio">
           <div class="tv__screen" data-embed-facade>
@@ -86,32 +86,32 @@
 
     <section class="section">
       <div class="wrap sala-grid">
-        <div class="reveal">
-          <h2 class="display display--m">Toca na sessão</h2>
-          <p class="muted" style="margin:14px 0 24px;max-width:44ch">MARONASKS é a playlist do estúdio. Rap, funk e um Nirvana no fim. Ouve na ordem, confia.</p>
+        <div class="reveal" data-ed-secao="Playlist">
+          <h2 class="display display--m" data-ed="Título">Toca na sessão</h2>
+          <p class="muted" style="margin:14px 0 24px;max-width:44ch" data-ed="Texto">MARONASKS é a playlist do estúdio. Rap, funk e um Nirvana no fim. Ouve na ordem, confia.</p>
           <div class="embed">
             <iframe src="https://open.spotify.com/embed/playlist/63ik4dkmrl8umtK1OLSJS7?theme=0" title="Playlist MARONASKS no Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
           </div>
           <p class="small muted" style="margin-top:12px"><a href="https://open.spotify.com/playlist/63ik4dkmrl8umtK1OLSJS7" target="_blank" rel="noopener">Abrir no Spotify</a></p>
         </div>
-        <div class="reveal" data-delay="1">
-          <h2 class="display display--m">Vlogs de guest</h2>
-          <p class="muted" style="margin:14px 0 24px;max-width:44ch">O que acontece quando ele sai de Porto Alegre pra tatuar em outra cidade.</p>
+        <div class="reveal" data-delay="1" data-ed-secao="Vlogs">
+          <h2 class="display display--m" data-ed="Título">Vlogs de guest</h2>
+          <p class="muted" style="margin:14px 0 24px;max-width:44ch" data-ed="Texto">O que acontece quando ele sai de Porto Alegre pra tatuar em outra cidade.</p>
           <ul class="vlogs">
                         <li class="vlog">
-              <div><strong>Tatuando em São Paulo pela segunda vez</strong><span>Vlog, 17 min</span></div>
+              <div><strong data-ed="Vídeo (título)">Tatuando em São Paulo pela segunda vez</strong><span data-ed="Vídeo (detalhe)">Vlog, 17 min</span></div>
               <a class="link-arrow" href="https://www.youtube.com/watch?v=Umzc0sQMQTw" target="_blank" rel="noopener" aria-label="Assistir: Tatuando em São Paulo pela segunda vez">Ver
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
               </a>
             </li>
             <li class="vlog">
-              <div><strong>Guest em Curitiba e outras chucrezas</strong><span>Vlog, 8 min</span></div>
+              <div><strong data-ed="Vídeo (título)">Guest em Curitiba e outras chucrezas</strong><span data-ed="Vídeo (detalhe)">Vlog, 8 min</span></div>
               <a class="link-arrow" href="https://www.youtube.com/watch?v=77chgKuMKGo" target="_blank" rel="noopener" aria-label="Assistir: Guest CWB e outras chucrezas">Ver
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
               </a>
             </li>
             <li class="vlog">
-              <div><strong>Bastidores curtos no TikTok</strong><span>@maronezzz</span></div>
+              <div><strong data-ed="Vídeo (título)">Bastidores curtos no TikTok</strong><span data-ed="Vídeo (detalhe)">@maronezzz</span></div>
               <a class="link-arrow" href="https://www.tiktok.com/@maronezzz" target="_blank" rel="noopener" aria-label="Abrir TikTok">Ver
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
               </a>
@@ -125,8 +125,8 @@
     </section>
 
     <section class="section cta-band" style="padding-top:0">
-      <div class="wrap cta-band__in">
-        <h2 class="display display--l reveal">Cansou de esperar?</h2>
+      <div class="wrap cta-band__in" data-ed-secao="Chamada final">
+        <h2 class="display display--l reveal" data-ed="Título">Cansou de esperar?</h2>
         <div class="cta-band__actions reveal" data-delay="1">
           <a class="btn btn--wide" href="/orcamento">Pedir orçamento
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -178,6 +178,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261124h" defer></script>
+  <script src="js/main.js?v=20261209a" defer></script>
 </body>
 </html>

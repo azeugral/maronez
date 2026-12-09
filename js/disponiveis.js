@@ -2,13 +2,17 @@
    (O provador 3D saiu do site por enquanto: volta quando a prova no corpo estiver 100%.) */
 (() => {
   const SITE = "https://maronez.com.br/";
+  // nome, número e imagem grande vêm dos campos do painel (span Nome, posição na grade, data-full da img)
+  const nome = (b) => (b.querySelector('[data-ed="Nome"]') || {}).textContent?.trim() || b.dataset.nome || "";
+  const full = (b) => b.querySelector("img").dataset.full || b.dataset.full;
+  const num = (b) => b.dataset.n || String([...document.querySelectorAll(".disp__btn")].indexOf(b) + 1).padStart(2, "0");
   // mensagem pronta: número, nome e link da imagem (ele vê qual é sem procurar)
   const wa = (b) => {
     const cfg = window.MARONEZ || {}, num = cfg.whatsappNumber || "555191248594";
     const msg = [
       "Fala Maronez! Curti um dos teus disponíveis:",
-      `Nº ${b.dataset.n} · ${b.dataset.nome}`,
-      SITE + b.dataset.full,
+      `Nº ${num(b)} · ${nome(b)}`,
+      SITE + full(b),
       "",
       "Quero saber valor e data pra fazer.",
     ].join("\n");
@@ -34,7 +38,7 @@
   const visiveis = () => botoes.filter((b) => !b.closest(".disp").classList.contains("is-hidden"));
   function abre(b) {
     atual = botoes.indexOf(b);
-    img.src = b.dataset.full; img.alt = b.querySelector("img").alt;
+    img.src = full(b); img.alt = b.querySelector("img").alt;
     zPedir.href = wa(b);
     if (!z.open) z.showModal();
   }
@@ -42,7 +46,7 @@
   botoes.forEach((b) => {
     b.addEventListener("click", () => abre(b));
     // pré-carrega a imagem grande quando o dedo/mouse chega no cartão
-    b.addEventListener("pointerenter", () => { const i = new Image(); i.src = b.dataset.full; }, { once: true });
+    b.addEventListener("pointerenter", () => { const i = new Image(); i.src = full(b); }, { once: true });
   });
   z.querySelector("[data-z-ant]").addEventListener("click", () => passa(-1));
   z.querySelector("[data-z-prox]").addEventListener("click", () => passa(1));
